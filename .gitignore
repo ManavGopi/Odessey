@@ -1,0 +1,13 @@
+/AI_Model_Weights
+*.mp4
+realtime_analysis
+dist
+build
+analysis_results
+firebase_service_account.json
+firebase_service_account.json
+*.mp4
+__pycache__/
+analysis_history/
+firebase_backups/
+*.db

@@ -1,0 +1,47 @@
+{
+  "overall_statistics": {
+    "total_activity_records": 4983,
+    "activity_distribution": {
+      "unknown": 2896,
+      "writing": 2064,
+      "listening": 16,
+      "raising_hand": 7
+    },
+    "attention_distribution": {
+      "partially_focused": 2908,
+      "focused": 2075
+    },
+    "engagement_distribution": {
+      "partially_engaged": 1830,
+      "engaged": 2087
+    },
+    "overall_engagement_rate": "78.6%"
+  },
+  "by_zone": {
+    "front_zone": {
+      "activity_distribution": {
+        "unknown": 1663,
+        "writing": 815,
+        "listening": 4
+      },
+      "engagement_rate": "100.0%"
+    },
+    "middle_zone": {
+      "activity_distribution": {
+        "unknown": 1120,
+        "writing": 1101,
+        "listening": 10,
+        "raising_hand": 7
+      },
+      "engagement_rate": "57.4%"
+    },
+    "back_zone": {
+      "activity_distribution": {
+        "writing": 148,
+        "listening": 2,
+        "unknown": 113
+      },
+      "engagement_rate": "57.0%"
+    }
+  }
+}
